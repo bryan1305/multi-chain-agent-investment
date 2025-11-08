@@ -94,4 +94,4 @@ data/      Local caches (vector store, ticker cache)
 tests/     Workflow and ingestion checks
 ```
 
-
+Developer: [@Manokil](https://t.me/Rust0x_726)
